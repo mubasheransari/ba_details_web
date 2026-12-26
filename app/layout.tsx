@@ -43,6 +43,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <nav aria-label="Main">
               <Link href="/#features">Features</Link>
               <Link href="/#data">Your data</Link>
+              <Link href="/privacy">Privacy policy</Link>
               <Link href="/delete-account">Delete account</Link>
             </nav>
           </div>
@@ -55,6 +56,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <p>
               © {SITE.copyrightYear} {SITE.companyName}. {SITE.appName} is for
               BA team members working in retail marts.
+            </p>
+            <p>
+              <Link href="/privacy">Privacy policy</Link>
             </p>
             {/* <p>
               <a href={`mailto:${SITE.supportEmail}`}>{SITE.supportEmail}</a>

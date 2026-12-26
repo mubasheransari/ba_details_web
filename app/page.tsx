@@ -166,7 +166,9 @@ export default function Home() {
             </table>
           </div>
           <p className="section-note">{SITE.dataSharing}</p>
-          <p className="fineprint">Last updated {SITE.lastUpdated}.</p>
+          <p className="section-note">
+            <Link href="/privacy">Read the full privacy policy</Link>
+          </p>
         </div>
       </section>
 

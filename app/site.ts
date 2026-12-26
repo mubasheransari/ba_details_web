@@ -2,11 +2,11 @@
 // Items marked TODO must match your Play Console listing and Data safety form.
 
 export const SITE = {
-  appName: "",
-  packageName: "",
+  appName: "BA Sales",
+  packageName: "com.sales.ba",
 
   // TODO: use the developer name exactly as it appears on your Play Store listing.
-  companyName: "Your Company Name",
+  companyName: "mobileapps112299",
 
   // TODO: an inbox you actually check. Google may test it.
   supportEmail: "support@yourcompany.com",
@@ -22,9 +22,12 @@ export const SITE = {
 
   // TODO: say who receives the data (hosting provider, BA management, etc.)
   dataSharing:
-    "[Describe who receives this data, for example BA management and the cloud services that host the app.]",
+    "Your data is available to authorised BA management and administrators, and to the service providers that host the app and supply its maps.",
 
-  lastUpdated: "December 7, 2026",
+  // Set to true only after confirming the app sends all data over HTTPS.
+  encryptedInTransit: false,
+
+  lastUpdated: "December 26, 2026",
   copyrightYear: 2026,
   playStoreUrl: "https://play.google.com/store/apps/details?id=com.sales.ba",
 } as const;
